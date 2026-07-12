@@ -1,0 +1,86 @@
+{
+  "hash": "7ce51eca",
+  "configHash": "b1bb2022",
+  "lockfileHash": "c99e772e",
+  "browserHash": "9d6917a8",
+  "optimized": {
+    "framer-motion": {
+      "src": "../../framer-motion/dist/es/index.mjs",
+      "file": "framer-motion.js",
+      "fileHash": "03268ebb",
+      "needsInterop": false
+    },
+    "gsap": {
+      "src": "../../gsap/index.js",
+      "file": "gsap.js",
+      "fileHash": "67d590f9",
+      "needsInterop": false
+    },
+    "lenis": {
+      "src": "../../lenis/dist/lenis.mjs",
+      "file": "lenis.js",
+      "fileHash": "9adab8eb",
+      "needsInterop": false
+    },
+    "lucide-react": {
+      "src": "../../lucide-react/dist/esm/lucide-react.mjs",
+      "file": "lucide-react.js",
+      "fileHash": "e38ff246",
+      "needsInterop": false
+    },
+    "react-countup": {
+      "src": "../../react-countup/build/index.js",
+      "file": "react-countup.js",
+      "fileHash": "9164c646",
+      "needsInterop": true
+    },
+    "react-dom": {
+      "src": "../../react-dom/index.js",
+      "file": "react-dom.js",
+      "fileHash": "9e6c675d",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "8fec1485",
+      "needsInterop": true
+    },
+    "react-fast-marquee": {
+      "src": "../../react-fast-marquee/dist/index.js",
+      "file": "react-fast-marquee.js",
+      "fileHash": "7e8a36f2",
+      "needsInterop": true
+    },
+    "react-intersection-observer": {
+      "src": "../../react-intersection-observer/dist/index.mjs",
+      "file": "react-intersection-observer.js",
+      "fileHash": "7ca9f819",
+      "needsInterop": false
+    },
+    "react": {
+      "src": "../../react/index.js",
+      "file": "react.js",
+      "fileHash": "a53121e0",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "d1d97705",
+      "needsInterop": true
+    },
+    "react/jsx-runtime": {
+      "src": "../../react/jsx-runtime.js",
+      "file": "react_jsx-runtime.js",
+      "fileHash": "28193f06",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "rolldown-runtime-B-1-B7_t": {
+      "file": "rolldown-runtime-B-1-B7_t.js",
+      "isDynamicEntry": false
+    }
+  }
+}
